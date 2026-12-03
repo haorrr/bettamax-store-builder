@@ -34,7 +34,12 @@ A Claude skill that teaches Claude how to **edit BettaMax online stores** (admin
 ### Requirements
 
 - Claude with skills support (Claude app, or Claude Code).
-- Browser access for Claude: **Claude in Chrome** or the built-in browser, signed in to your BettaMax admin.
+- **Claude in Chrome extension (required).** Claude has to see and click inside your BettaMax admin, and it does that through this extension.
+  1. Open the Chrome Web Store and search for **"Claude in Chrome"** (published by Anthropic).
+  2. Click **Add to Chrome** and sign in with your Claude account.
+  3. Open your BettaMax admin in that Chrome window, signed in, then start the chat from the Claude side panel or the Claude app.
+  - In the Claude desktop app you can use the built-in browser instead.
+- A BettaMax account with access to **Online store → Themes**.
 
 ### Installation
 
@@ -52,7 +57,14 @@ cp SKILL.md ~/.claude/skills/bettamax-store-builder/
 
 ### Usage
 
-Open your BettaMax theme editor in the browser, then ask Claude, for example:
+**Before you start:** open the **theme editor for the product you want to edit**, signed in, in the Chrome window that Claude controls:
+
+1. In the BettaMax admin, go to **Online store → Themes**.
+2. On the **live theme** (the top one), click **Edit theme**.
+3. In the template dropdown at the top of the editor, choose **Product page**, then the template used by your product. Use **Assign product** to make sure that template is attached to the product.
+4. Leave this tab open. Claude works directly in it.
+
+Then ask Claude, for example:
 
 ```
 /clone https://example-store.com/products/some-product
@@ -115,7 +127,12 @@ bettamax-store-builder/
 ### Yêu cầu
 
 - Claude có hỗ trợ skill (ứng dụng Claude hoặc Claude Code).
-- Claude truy cập được trình duyệt (**Claude in Chrome** hoặc trình duyệt tích hợp), đã đăng nhập sẵn trang quản trị BettaMax.
+- **Tiện ích Claude in Chrome (bắt buộc).** Claude cần nhìn thấy và bấm được trong trang quản trị BettaMax, và nó làm việc đó qua tiện ích này.
+  1. Vào Chrome Web Store, tìm **"Claude in Chrome"** (nhà phát hành Anthropic).
+  2. Bấm **Thêm vào Chrome** (Add to Chrome) rồi đăng nhập tài khoản Claude.
+  3. Mở trang quản trị BettaMax trong Chrome đó (đã đăng nhập), rồi bắt đầu trò chuyện từ khung Claude bên cạnh hoặc từ ứng dụng Claude.
+  - Nếu dùng ứng dụng Claude trên máy tính, bạn có thể dùng trình duyệt tích hợp thay cho tiện ích.
+- Tài khoản BettaMax có quyền vào **Online store → Themes**.
 
 ### Cài đặt
 
@@ -133,7 +150,14 @@ cp SKILL.md ~/.claude/skills/bettamax-store-builder/
 
 ### Cách dùng
 
-Mở editor theme BettaMax trên trình duyệt, rồi nhắn cho Claude, ví dụ:
+**Trước khi bắt đầu:** mở sẵn **trang chỉnh sửa theme của sản phẩm cần làm** (đã đăng nhập) trong cửa sổ Chrome mà Claude điều khiển:
+
+1. Trong trang quản trị BettaMax, vào **Online store → Themes**.
+2. Ở **theme đang chạy** (theme trên cùng), bấm **Edit theme**.
+3. Ở danh sách template phía trên editor, chọn **Product page**, rồi chọn template mà sản phẩm đang dùng. Dùng **Assign product** để chắc chắn template đã được gán cho sản phẩm.
+4. Giữ nguyên tab này. Claude sẽ làm việc trực tiếp trên tab đó.
+
+Sau đó nhắn cho Claude, ví dụ:
 
 ```
 /clone https://example-store.com/products/some-product
